@@ -1,0 +1,28 @@
+# Nama paket internal dipertahankan agar impor proyek UTS tetap kompatibel.
+name: aplikasi_doa_uts
+description: "Kumpulan Doa Harian dengan pencarian dan jelajah doa berdasarkan situasi."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic-Regular.ttf
+  assets:
+    - assets/fonts/OFL.txt
